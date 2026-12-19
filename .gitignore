@@ -1,0 +1,17 @@
+# Build output
+build/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+# Reports generated at runtime (samples are kept in sample-reports/)
+/*.pdf

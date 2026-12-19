@@ -1,0 +1,5 @@
+CSC210	Programming II	1002
+CCE301	Signals and Systems	1003
+CCE320	Communication Systems	1003
+CSC250	Databases	1002
+ENG201	Technical English	1002
